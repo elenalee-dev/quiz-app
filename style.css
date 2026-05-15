@@ -1,0 +1,123 @@
+body {
+    background-image: url('https://images.unsplash.com/photo-1749498985975-ad7fc77e01a6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: "Cormorant Infant", serif;
+}
+
+h1 {
+    font-family: "Cormorant Unicase", serif;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 35px;
+    color: #a04f34;
+}
+
+#myForm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    font-size: 25px;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(237, 230, 230, 0.7);
+    padding: 20px;
+    width: 990px;
+    margin-bottom: 15px;
+    border-radius: 30px;
+}
+
+label {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+img {
+    align-self: center;
+    margin: 5px;
+}
+
+input[type="radio"] {
+    accent-color: #b07e6e;
+    width: 16px;
+    height: 16px;
+}
+
+.answers {
+    display: flex;
+    justify-content: space-between;
+}
+
+.mySpan {
+    display: none;
+}
+
+#btn, #reset, #cheating {
+    font-family: "Cormorant Unicase", serif;
+    font-size: 25px;
+    padding: 10px;
+    margin: 15px;
+    width: 400px;
+    background-color: #b07e6e;
+    border: none;
+    border-radius: 20px;
+}
+
+#show {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.buttons {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+#reset, #cheating {
+    background-color: rgb(176, 126, 110, 0.7);
+}
+
+@media all and (max-width: 800px) {
+    h1 {
+        font-size: 30px;
+    }
+    .question {
+        font-size: 25px;
+        width: 600px;
+        align-self: start;
+    }
+
+    .answers {
+        flex-direction: column;
+    }
+
+    #btn, #reset, #cheating {
+        font-size: 20px;
+        width: 250px;
+    }
+}
+
+@media all and (max-width: 500px) {
+    .question {
+        width: 330px;
+    }
+
+    #btn, #reset, #cheating {
+        width: 150px;
+        font-size: 15px;
+    }
+
+    #cheating {
+        margin-bottom: 10px;
+    }
+
+    #show {
+        font-size: 25px;
+    }
+}
